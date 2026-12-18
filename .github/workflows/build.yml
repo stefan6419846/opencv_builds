@@ -27,6 +27,8 @@ jobs:
             python_verbose: '3.13'
           - python: 314
             python_verbose: '3.14'
+          - python: 315
+            python_verbose: '3.15'
     name: "Build with Python ${{ matrix.python_verbose }}"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
